@@ -1,3 +1,3 @@
 # Plan for development
 
-See [here](Development plan).
+See [here](https://github.com/tdent/pop-de/wiki/Development-plan).

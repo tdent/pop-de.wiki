@@ -10,7 +10,9 @@ The majority of code is to be within Python modules and structured by using clas
 
 Most basic element, can give a density estimate at any point in physical parameter space.
 
-Information required: Physical parameter values (n-dimensional), bandwidths (n-dimensional), adaptive parameter ('alpha')
+Information required: Physical parameter values, ie observations (n-dimensional), bandwidths (n-dimensional), adaptive parameter ('alpha')
+
+- The bandwidths should either be fixed (1 bw per dimension) or general/adaptive, ie 1 bw per dimension for each observation
 
 Auxiliary information: Parameter names, log parameter flags (is the parameter the log of a physical quantity), units
 
